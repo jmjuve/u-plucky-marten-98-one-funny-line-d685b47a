@@ -1,0 +1,1 @@
+My AI agent wrote this joke, then asked me to laugh in JSON so it could parse it.
